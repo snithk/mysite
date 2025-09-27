@@ -1,0 +1,138 @@
+*{
+  position: relative;
+  animation: fallDown 0.8s ease-out;
+}
+.app{
+  left: 10px;
+  text-align: center;
+  
+  margin-left: 20px;
+}
+
+.h1{
+ 
+  position: fixed;
+  top: 0;                /* stick to the top */
+  left: 0;               /* align to the left */
+  width: 100%;           /* full screen width */
+  background-color: #555;
+  color: rgb(247, 249, 245);
+  height: 50px;          /* same as .h1 height if you want consistency */
+  display: flex;         
+  align-items: center;   /* vertically center content */
+  justify-content: center; /* horizontally center content */
+  z-index: 1000;         /* stay above other elements */
+}
+  
+
+.About {
+
+
+  margin-top: 60px;
+  margin-left: 20px;
+  background-color: #f9f9f9;
+  text-align: left;
+}
+
+.members-row {
+  display: flex;   
+  justify-content:flex-start;  
+  align-items: flex-end; 
+  gap: 50px;                 /* spacing between members */
+  margin-top: 20px;
+  flex-wrap: wrap;          /* wrap to next line if needed */
+  
+
+}
+
+.member-box {
+  width: 150px;
+  height: 100px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;    /* name on top, city below */
+  align-items: center;
+  justify-content: flex-start;
+  border: #980909 solid 2px;
+  margin: 10px;
+  background-color: aqua;
+  color: rgb(231, 144, 14);
+  cursor: pointer;
+}
+.member-box :hover{
+  background-color: rgb(104, 27, 211);
+  color: #f5eeee;
+  
+}
+
+.a {
+  font-weight: bold;
+  font-size: 18px;
+  color: rgb(231, 144, 14);
+}
+
+.b{
+  font-size: 16px;
+  color:rgb(224, 141, 15);
+}
+.btn1{
+      margin-top: 100px;
+      padding: 10px 20px;
+    
+
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 20px;
+ 
+      
+}
+.btn{
+  background-color: rgb(104, 27, 211);
+  color: #f5eeee;
+  height: 40px;
+  width: 200px;
+
+}
+.btn:hover {
+  background-color: rgb(40, 108, 30);
+  color: rgb(13, 13, 236);
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+ 
+
+  
+}
+.random-member{
+
+  font-size: 20px;
+  font-weight: bold;
+  
+  
+position: relative;
+  animation: fallDown 0.8s ease-out;
+
+}
+@keyframes fallDown {
+  0% {
+    transform: translateY(-500px); /* start above screen */
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);      /* settle in place */
+    opacity: 1;
+  }
+}
+.h2{
+  text-align: center;
+}
+.random{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+}
+
